@@ -175,7 +175,7 @@ video{display:block;max-width:100%;background:#2a2a2a}
 
 /* ---------- SHOC ---------- */
 :root{--cream:#FFFFFF}.section--light{border-top:1px solid #ECECEC;border-bottom:1px solid #ECECEC}
-.adv{padding:22px;border:2px solid #1C1C1C;border-radius:6px;background:#fff}.adv svg{width:30px;height:30px;color:var(--or);margin-bottom:10px}.adv h3{margin:0 0 6px}.adv p{margin:0;color:#444}
+.adv{padding:22px;border:2px solid #1C1C1C;border-radius:6px;background:#fff}.adv svg{width:30px;height:30px;color:var(--or);margin-bottom:10px}.adv h3{margin:0 0 6px;color:#1C1C1C}.adv p{margin:0;color:#444}
 .advgrid{display:grid;gap:16px;margin:24px 0}@media(min-width:760px){.advgrid{grid-template-columns:repeat(3,1fr)}}
 .pricebig{font:800 1.15rem Barlow,sans-serif;margin:0 0 6px}.pricebig b{color:var(--or);font-size:1.5rem}
 .logo--foot{display:inline-block;background:#fff;padding:6px 10px;border-radius:6px;margin-bottom:14px}.footer .logo--foot img{margin:0}
